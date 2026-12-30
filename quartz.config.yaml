@@ -1,0 +1,11 @@
+extends: default
+configuration:
+  pageTitle: 나의 공부 기록
+  locale: ko-KR
+  baseUrl: qoqqio-dot.github.io/study-blog
+  analytics: null
+  theme:
+    typography:
+      header: Noto Sans KR
+      body: Noto Sans KR
+      code: IBM Plex Mono
